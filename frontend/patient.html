@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Portal | Smart Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>✚ Patient Portal</h2>
+        <a href="index.html">← Home</a>
+    </nav>
+
+    <section class="page-banner">
+        <span class="section-tag">PATIENT SERVICES</span>
+        <h1>Your Healthcare Dashboard</h1>
+        <p>Register, find doctors and manage your appointments in one place.</p>
+    </section>
+
+    <main class="dashboard-content">
+
+        <!-- PATIENT REGISTRATION -->
+
+        <section class="content-section">
+            <div class="section-heading">
+                <span class="section-tag">GET STARTED</span>
+                <h2>Patient Registration</h2>
+                <p>Enter your details to register with Smart Hospital.</p>
+            </div>
+
+            <div class="form-container">
+                <form id="patientForm">
+
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                    <label>Gender</label>
+                    <select id="gender">
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label>Date of Birth</label>
+                    <input type="date" id="dob">
+
+                    <button type="submit">Register Patient →</button>
+
+                </form>
+
+                <p id="message"></p>
+            </div>
+        </section>
+
+        <!-- AVAILABLE DOCTORS -->
+
+        <section class="content-section doctor-section">
+
+            <div class="section-heading">
+                <span class="section-tag">OUR MEDICAL TEAM</span>
+                <h2>Available Doctors</h2>
+                <p>Explore our doctors and their specializations.</p>
+            </div>
+
+            <div id="doctorList" class="cards">
+                Loading doctors...
+            </div>
+
+        </section>
+
+        <!-- APPOINTMENT BOOKING -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">BOOK A VISIT</span>
+                <h2>Book an Appointment</h2>
+                <p>Choose your doctor and preferred appointment slot.</p>
+            </div>
+
+            <div class="form-container">
+
+                <form id="appointmentForm">
+
+                    <label>Select Patient</label>
+                    <select id="appointmentPatient" required>
+                        <option value="">Choose a Patient</option>
+                    </select>
+
+                    <label>Select Doctor</label>
+                    <select id="appointmentDoctor" required>
+                        <option value="">Choose a Doctor</option>
+                    </select>
+
+                    <label>Select Available Date</label>
+                    <select id="appointmentDate" required>
+                        <option value="">Choose a Date</option>
+                    </select>
+
+                    <label>Select Time</label>
+                    <select id="appointmentTime" required>
+                        <option value="">Choose a Time</option>
+                    </select>
+
+                    <label>Reason for Appointment</label>
+                    <input
+                        type="text"
+                        id="appointmentReason"
+                        placeholder="Enter reason for appointment"
+                        required
+                    >
+
+                    <button type="submit">Confirm Appointment →</button>
+
+                    <p id="appointmentMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- APPOINTMENT HISTORY -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">YOUR RECORDS</span>
+                <h2>My Appointment History</h2>
+                <p>View your previous and current appointment details.</p>
+            </div>
+
+            <div class="form-container history-form">
+
+                <label>Select Patient</label>
+
+                <select id="historyPatient">
+                    <option value="">Choose a Patient</option>
+                </select>
+
+                <button type="button" id="viewHistoryBtn">
+                    View Appointment History
+                </button>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Doctor</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentHistoryTable">
+                        <tr>
+                            <td colspan="6">
+                                Select a patient to view appointment history
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

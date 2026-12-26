@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard | Smart Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>✚ Doctor Dashboard</h2>
+        <a href="index.html">← Home</a>
+    </nav>
+
+    <section class="page-banner">
+        <span class="section-tag">DOCTOR PORTAL</span>
+        <h1>Appointment Management</h1>
+        <p>View patient appointments and update their status.</p>
+    </section>
+
+    <main class="dashboard-content">
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">YOUR SCHEDULE</span>
+                <h2>My Appointments</h2>
+                <p>Select your doctor profile to view scheduled appointments.</p>
+            </div>
+
+            <div class="form-container doctor-select-form">
+
+                <label>Select Doctor</label>
+
+                <select id="doctorDashboardSelect">
+                    <option value="">Choose a Doctor</option>
+                </select>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Patient</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="doctorAppointmentTable">
+                        <tr>
+                            <td colspan="7">
+                                Select a doctor to view appointments
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

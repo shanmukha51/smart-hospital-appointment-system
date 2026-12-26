@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptionist Dashboard | Smart Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>✚ Receptionist Dashboard</h2>
+        <a href="index.html">← Home</a>
+    </nav>
+
+    <section class="page-banner">
+        <span class="section-tag">ADMINISTRATION</span>
+        <h1>Appointment Management</h1>
+        <p>Monitor appointments and manage hospital records efficiently.</p>
+    </section>
+
+    <main class="dashboard-content">
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">DASHBOARD OVERVIEW</span>
+                <h2>Appointment Statistics</h2>
+                <p>A quick overview of all hospital appointments.</p>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <span class="stat-icon">▣</span>
+                    <h3>Total Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">◷</span>
+                    <h3>Booked</h3>
+                    <p id="bookedAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">×</span>
+                    <h3>Cancelled</h3>
+                    <p id="cancelledAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">✓</span>
+                    <h3>Completed</h3>
+                    <p id="completedAppointments">0</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">ANALYTICS</span>
+                <h2>Appointment Status Overview</h2>
+                <p>Understand the distribution of appointment statuses.</p>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="appointmentChart"></canvas>
+            </div>
+
+        </section>
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <span class="section-tag">APPOINTMENT RECORDS</span>
+                <h2>Search and Filter Appointments</h2>
+                <p>Find appointments using patient name, doctor, status or date.</p>
+            </div>
+
+            <div class="form-container filter-container">
+
+                <label>Search Patient Name</label>
+                <input
+                    type="text"
+                    id="searchPatient"
+                    placeholder="Enter patient name"
+                >
+
+                <label>Filter by Doctor</label>
+                <select id="filterDoctor">
+                    <option value="">All Doctors</option>
+                </select>
+
+                <label>Filter by Status</label>
+                <select id="filterStatus">
+                    <option value="">All Statuses</option>
+                    <option value="Booked">Booked</option>
+                    <option value="Cancelled">Cancelled</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <label>Filter by Date</label>
+                <input type="date" id="filterDate">
+
+                <button type="button" id="resetFilters">
+                    Reset Filters
+                </button>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Patient</th>
+                            <th>Doctor</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="appointmentTable">
+                        <tr>
+                            <td colspan="8">Loading appointments...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Hospital. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
